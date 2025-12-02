@@ -1,127 +1,131 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GameHub – Tu portal de videojuegos</title>
-    <script type="module" src="/src/main.js"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" />
-    <link rel="stylesheet" href="src/style.css">
-  </head>
-  <body class="bg-gray-900 text-white">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameHub – Tu portal de videojuegos</title>
+  <script type="module" src="/src/main.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" />
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body class="bg-gray-900 text-white">
 
-    <!-- NAVBAR -->
-    <nav class="flex justify-between items-center px-8 py-6 bg-gray-950">
-      <h1 class="text-2xl font-bold text-red-500">GAME<span class="text-white">HUB</span></h1>
-      <ul class="hidden md:flex gap-8 text-gray-300">
-        <li><a href="#home" class="hover:text-red-400">Inicio</a></li>
-        <li><a href="#games" class="hover:text-red-400">Juegos</a></li>
-        <li><a href="#news" class="hover:text-red-400">Noticias</a></li>
-        <li><a href="#contact" class="hover:text-red-400">Contacto</a></li>
-      </ul>
-      <button class="md:hidden px-4 py-2 bg-red-600 rounded-lg">Menu</button>
-    </nav>
+  <nav class="flex justify-between items-center px-8 py-6 bg-gray-950">
+    <h1 class="text-2xl font-bold text-red-500">GAME<span class="text-white">HUB</span></h1>
+    <ul class="hidden md:flex gap-8 text-gray-300">
+      <li><a href="#home" class="hover:text-red-400 transition duration-300">Inicio</a></li>
+      <li><a href="#games" class="hover:text-red-400 transition duration-300">Juegos</a></li>
+      <li><a href="#news" class="hover:text-red-400 transition duration-300">Noticias</a></li>
+      <li><a href="#contact" class="hover:text-red-400 transition duration-300">Contacto</a></li>
+    </ul>
+    <button class="md:hidden px-4 py-2 bg-red-600 rounded-lg hover:bg-red-700 transition duration-300">Menu</button>
+  </nav>
 
-    <!-- HERO -->
-    <section id="home" class="px-8 py-24 text-center bg-[url('https://images.unsplash.com/photo-1605902711622-cfb43c44367f?auto=format&fit=crop&w=1500&q=80')] bg-cover bg-center">
-      <h2 class="text-5xl md:text-6xl font-extrabold drop-shadow-xl">
-        Bienvenido al Futuro del Gaming
-      </h2>
-      <p class="mt-6 text-lg text-gray-200 max-w-2xl mx-auto">
-        Descubre los mejores juegos, noticias y lanzamientos en un solo lugar.
-      </p>
-      <div class="mt-8 flex justify-center gap-4">
-        <a href="#games" class="px-6 py-3 bg-red-600 rounded-lg hover:bg-red-700">
-          Explorar Juegos
-        </a>
-        <a href="#news" class="px-6 py-3 bg-gray-700 rounded-lg hover:bg-gray-600">
-          Últimas noticias
-        </a>
-      </div>
-    </section>
+  <section id="home" class="px-8 py-24 text-center bg-[url('https://images.unsplash.com/photo-1605902711622-cfb43c44367f?auto=format&fit=crop&w=1500&q=80')] bg-cover bg-center">
+    <h2 class="text-5xl md:text-6xl font-extrabold drop-shadow-lg leading-tight">
+      Bienvenido al Futuro del Gaming
+    </h2>
+    <p class="mt-6 text-xl text-gray-200 max-w-2xl mx-auto drop-shadow-md">
+      Descubre los mejores juegos, noticias y lanzamientos en un solo lugar.
+    </p>
+    <div class="mt-10 flex justify-center gap-4">
+      <a href="#games" class="px-8 py-3 text-lg font-semibold bg-red-600 rounded-lg hover:bg-red-700 transition duration-300 shadow-xl">
+        Explorar Juegos
+      </a>
+      <a href="#news" class="px-8 py-3 text-lg font-semibold bg-gray-700 rounded-lg hover:bg-gray-600 transition duration-300 shadow-xl">
+        Últimas noticias
+      </a>
+    </div>
+  </section>
 
-    <!-- GAMES SECTION -->
-    <section id="games" class="px-8 py-20">
-      <h3 class="text-4xl font-bold text-center mb-12">Juegos Destacados</h3>
-      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-10">
+  <section id="games" class="px-8 py-20">
+    <h3 class="text-4xl font-bold text-center mb-16">Juegos Destacados</h3>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 max-w-7xl mx-auto">
 
-        <!-- CARD -->
-        <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
-          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80" />
-          <div class="p-5">
-            <h4 class="text-xl font-semibold">Cyber Assault</h4>
-            <p class="text-gray-400 mt-2">Shooter futurista con acción frenética.</p>
-          </div>
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl hover:scale-[1.03] transition duration-300 ease-in-out cursor-pointer">
+        <img class="h-48 w-full object-cover" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80" alt="Cyber Assault" />
+        <div class="p-5">
+          <h4 class="text-2xl font-semibold text-red-400">Cyber Assault</h4>
+          <p class="text-gray-400 mt-2 text-sm">Shooter futurista con acción frenética.</p>
+          <span class="inline-block mt-3 px-3 py-1 text-xs font-semibold bg-red-800 rounded-full">FPS</span>
         </div>
+      </div>
 
-        <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
-          <img src="https://images.unsplash.com/photo-1611599536235-5b2af2d287f8?auto=format&fit=crop&w=900&q=80" />
-          <div class="p-5">
-            <h4 class="text-xl font-semibold">Racing Night</h4>
-            <p class="text-gray-400 mt-2">Carreras nocturnas de alta velocidad.</p>
-          </div>
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl hover:scale-[1.03] transition duration-300 ease-in-out cursor-pointer">
+        <img class="h-48 w-full object-cover" src="https://images.unsplash.com/photo-1611599536235-5b2af2d287f8?auto=format&fit=crop&w=900&q=80" alt="Racing Night" />
+        <div class="p-5">
+          <h4 class="text-2xl font-semibold text-red-400">Racing Night</h4>
+          <p class="text-gray-400 mt-2 text-sm">Carreras nocturnas de alta velocidad.</p>
+          <span class="inline-block mt-3 px-3 py-1 text-xs font-semibold bg-red-800 rounded-full">Simulación</span>
         </div>
+      </div>
 
-        <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
-          <img src="https://images.unsplash.com/photo-1606112219348-204d7d8b94ee?auto=format&fit=crop&w=900&q=80" />
-          <div class="p-5">
-            <h4 class="text-xl font-semibold">Fantasy Realms</h4>
-            <p class="text-gray-400 mt-2">RPG inmersivo en tierras mágicas.</p>
-          </div>
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl hover:scale-[1.03] transition duration-300 ease-in-out cursor-pointer">
+        <img class="h-48 w-full object-cover" src="https://images.unsplash.com/photo-1606112219348-204d7d8b94ee?auto=format&fit=crop&w=900&q=80" alt="Fantasy Realms" />
+        <div class="p-5">
+          <h4 class="text-2xl font-semibold text-red-400">Fantasy Realms</h4>
+          <p class="text-gray-400 mt-2 text-sm">RPG inmersivo en tierras mágicas.</p>
+          <span class="inline-block mt-3 px-3 py-1 text-xs font-semibold bg-red-800 rounded-full">RPG</span>
         </div>
-
       </div>
-    </section>
 
-    <!-- NEWS -->
-    <section id="news" class="px-8 py-20 bg-gray-950">
-      <h3 class="text-4xl font-bold text-center mb-12">Últimas Noticias</h3>
-      <div class="space-y-8 max-w-3xl mx-auto">
-
-        <article class="border-l-4 border-red-600 pl-4">
-          <h4 class="text-2xl font-semibold">Nuevo tráiler de “Galaxy Wars 7”</h4>
-          <p class="text-gray-400 mt-2">
-            El nuevo título promete gráficos revolucionarios y un modo cooperativo completamente rediseñado.
-          </p>
-        </article>
-
-        <article class="border-l-4 border-red-600 pl-4">
-          <h4 class="text-2xl font-semibold">Actualización masiva de “Legends Online”</h4>
-          <p class="text-gray-400 mt-2">
-            Se añaden 3 mapas, un sistema de clanes y mejoras en el rendimiento.
-          </p>
-        </article>
-
-        <article class="border-l-4 border-red-600 pl-4">
-          <h4 class="text-2xl font-semibold">E-Sports: torneo mundial anunciado</h4>
-          <p class="text-gray-400 mt-2">
-            Las pruebas clasificatorias comenzarán en enero, con un premio de 2 millones.
-          </p>
-        </article>
-
+      <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl hover:scale-[1.03] transition duration-300 ease-in-out cursor-pointer">
+        <img class="h-48 w-full object-cover" src="https://images.unsplash.com/photo-1542751371-adc38148e64c?auto=format&fit=crop&w=900&q=80" alt="Adventure Quest" />
+        <div class="p-5">
+          <h4 class="text-2xl font-semibold text-red-400">Adventure Quest</h4>
+          <p class="text-gray-400 mt-2 text-sm">Plataformas clásico con gráficos modernos.</p>
+          <span class="inline-block mt-3 px-3 py-1 text-xs font-semibold bg-red-800 rounded-full">Aventura</span>
+        </div>
       </div>
-    </section>
 
-    <!-- CONTACT CTA -->
-    <section id="contact" class="px-8 py-20 text-center">
-      <h3 class="text-4xl font-bold mb-6">¿Quieres recibir las últimas novedades?</h3>
-      <p class="text-gray-300">Suscríbete para estar al día con nuevos lanzamientos.</p>
+    </div>
+  </section>
 
-      <div class="mt-6 flex justify-center gap-3">
-        <input
-          type="email"
-          placeholder="Tu correo"
-          class="px-4 py-2 rounded-lg text-black w-64"
-        />
-        <button class="px-4 py-2 bg-red-600 rounded-lg hover:bg-red-700">
-          Suscribirse
-        </button>
-      </div>
-    </section>
+  <section id="news" class="px-8 py-20 bg-gray-950">
+    <h3 class="text-4xl font-bold text-center mb-16">📰 Últimas Noticias</h3>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
 
-    <!-- FOOTER -->
-    <footer class="text-center py-6 bg-gray-950 text-gray-400">
-      © 2025 GameHub – Todos los derechos reservados
-    </footer>
-  </body>
+      <article class="bg-gray-800 p-6 rounded-xl shadow-lg border-t-4 border-red-600 hover:shadow-red-500/30 transition duration-300 cursor-pointer">
+        <span class="text-sm text-red-400 font-semibold uppercase">Lanzamientos</span>
+        <h4 class="text-2xl font-bold mt-2">Nuevo tráiler de “Galaxy Wars 7”</h4>
+        <p class="text-gray-400 mt-3">El nuevo título promete gráficos revolucionarios y un modo cooperativo completamente rediseñado.</p>
+        <a href="#" class="text-red-500 hover:text-red-400 mt-4 inline-block font-medium">Leer más →</a>
+      </article>
+
+      <article class="bg-gray-800 p-6 rounded-xl shadow-lg border-t-4 border-red-600 hover:shadow-red-500/30 transition duration-300 cursor-pointer">
+        <span class="text-sm text-red-400 font-semibold uppercase">Actualizaciones</span>
+        <h4 class="text-2xl font-bold mt-2">Actualización masiva de “Legends Online”</h4>
+        <p class="text-gray-400 mt-3">Se añaden 3 mapas, un sistema de clanes y mejoras en el rendimiento.</p>
+        <a href="#" class="text-red-500 hover:text-red-400 mt-4 inline-block font-medium">Leer más →</a>
+      </article>
+
+      <article class="bg-gray-800 p-6 rounded-xl shadow-lg border-t-4 border-red-600 hover:shadow-red-500/30 transition duration-300 cursor-pointer">
+        <span class="text-sm text-red-400 font-semibold uppercase">E-Sports</span>
+        <h4 class="text-2xl font-bold mt-2">E-Sports: torneo mundial anunciado</h4>
+        <p class="text-gray-400 mt-3">Las pruebas clasificatorias comenzarán en enero, con un premio de 2 millones.</p>
+        <a href="#" class="text-red-500 hover:text-red-400 mt-4 inline-block font-medium">Leer más →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="contact" class="px-8 py-20 text-center bg-gray-800/50">
+    <h3 class="text-4xl md:text-5xl font-extrabold mb-4 text-red-400">¡Únete a la Comunidad!</h3>
+    <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+      Suscríbete a nuestro *newsletter* para estar al día con nuevos lanzamientos, eventos y noticias exclusivas.
+    </p>
+
+    <div class="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4 max-w-md mx-auto">
+      <input type="email" placeholder="Ingresa tu correo electrónico" class="px-5 py-3 rounded-lg text-gray-900 w-full sm:w-2/3 focus:outline-none focus:ring-2 focus:ring-red-500" />
+      <button class="px-6 py-3 bg-red-600 rounded-lg hover:bg-red-700 w-full sm:w-1/3 font-semibold transition duration-300 shadow-md">
+        Suscribirse
+      </button>
+    </div>
+  </section>
+
+  <footer class="text-center py-6 bg-gray-950 text-gray-500 text-sm">
+    © 2025 GameHub – Todos los derechos reservados | Diseñado con Tailwind CSS
+  </footer>
+  
+</body>
 </html>
